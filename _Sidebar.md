@@ -1,0 +1,1 @@
+Today, I did some coding of inline, internal and external CSS. I learned about how it works and what it does to a website. 
